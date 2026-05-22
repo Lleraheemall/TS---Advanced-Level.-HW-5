@@ -1,0 +1,17 @@
+{
+  "name": "event-manager-ts",
+  "version": "1.0.0",
+  "description": "Advanced TypeScript Event Manager (HW5)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["typescript", "events"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  }
+}
